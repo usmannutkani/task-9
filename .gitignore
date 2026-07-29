@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+glove.6B.zip
+glove/
+comparison_report.txt
