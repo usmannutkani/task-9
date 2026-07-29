@@ -1,0 +1,39 @@
+=== Setting: Broad (5 components, top-5, threshold=0.1) ===
+  Components: 5, Sublinear TF: True
+  Top-k: 5, Threshold: 0.1
+
+Query: "How do neural networks work?"
+  [0.9964] Convolutional Neural Networks
+  [0.9880] Neural Network Architectures
+  [0.9473] Deep Learning Applications
+  [0.8228] Recurrent Neural Networks
+  [0.6453] Introduction to Machine Learning
+
+Query: "What is semantic search?"
+  [0.9627] Vector Search and Similarity
+  [0.9592] Semantic Search Overview
+  [0.8191] Information Retrieval Fundamentals
+  [0.6913] Word Embeddings and Vector Representations
+  [0.4165] Clustering Algorithms
+
+Query: "Tell me about clustering methods"
+  [0.9500] Clustering Algorithms
+  [0.8738] Data Preprocessing Techniques
+  [0.8520] Unsupervised Learning Methods
+  [0.7836] Dimensionality Reduction
+  [0.5762] Information Retrieval Fundamentals
+
+=== Setting: Precise (20 components, top-3, threshold=0.5) ===
+  Components: 20, Sublinear TF: True
+  Top-k: 3, Threshold: 0.5
+
+Query: "How do neural networks work?"
+  [0.6972] Neural Network Architectures
+  [0.6887] Convolutional Neural Networks
+
+Query: "What is semantic search?"
+  [0.8397] Semantic Search Overview
+  [0.5962] Vector Search and Similarity
+
+Query: "Tell me about clustering methods"
+  [0.9491] Clustering Algorithms

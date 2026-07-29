@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "title": "Introduction to Machine Learning",
+        "text": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on the development of computer programs that can access data and use it to learn for themselves."
+    },
+    {
+        "id": 2,
+        "title": "Supervised Learning Techniques",
+        "text": "Supervised learning is a type of machine learning where a model is trained on labeled data. The algorithm learns to map input features to output labels based on example input-output pairs. Common algorithms include linear regression, decision trees, and neural networks."
+    },
+    {
+        "id": 3,
+        "title": "Unsupervised Learning Methods",
+        "text": "Unsupervised learning involves training models on data without explicit labels. The algorithm tries to find patterns and structure in the data on its own. Clustering and dimensionality reduction are key techniques in this paradigm."
+    },
+    {
+        "id": 4,
+        "title": "Natural Language Processing",
+        "text": "Natural Language Processing (NLP) is a branch of AI that helps computers understand, interpret, and manipulate human language. NLP draws from linguistics and computer science to bridge the gap between human communication and computer understanding."
+    },
+    {
+        "id": 5,
+        "title": "Word Embeddings and Vector Representations",
+        "text": "Word embeddings are a type of word representation that allows words with similar meaning to have similar vector representations. They map words into dense vectors in a continuous vector space where semantic relationships are preserved."
+    },
+    {
+        "id": 6,
+        "title": "Neural Network Architectures",
+        "text": "Neural networks are computing systems inspired by biological neural networks. They consist of interconnected nodes (neurons) organized in layers. Deep learning uses multiple hidden layers to model complex patterns in data."
+    },
+    {
+        "id": 7,
+        "title": "Convolutional Neural Networks",
+        "text": "Convolutional Neural Networks (CNNs) are a class of deep neural networks commonly used for visual imagery analysis. They use convolutional layers to automatically learn spatial hierarchies of features from input images."
+    },
+    {
+        "id": 8,
+        "title": "Recurrent Neural Networks",
+        "text": "Recurrent Neural Networks (RNNs) are designed to handle sequential data. They maintain a hidden state that captures information about previous elements in the sequence, making them suitable for time series and text data."
+    },
+    {
+        "id": 9,
+        "title": "Transformer Models",
+        "text": "The Transformer architecture revolutionized NLP by using self-attention mechanisms to process all input tokens in parallel. It eliminates the need for recurrence and has become the foundation for models like BERT and GPT."
+    },
+    {
+        "id": 10,
+        "title": "BERT and Contextual Embeddings",
+        "text": "BERT (Bidirectional Encoder Representations from Transformers) is a pre-trained transformer model that generates contextual word embeddings. It understands the context of a word by looking at the words that come before and after it."
+    },
+    {
+        "id": 11,
+        "title": "Information Retrieval Fundamentals",
+        "text": "Information retrieval (IR) is the process of obtaining relevant information from a collection of resources. Search engines are the most visible IR applications, where users query a system to find documents relevant to their needs."
+    },
+    {
+        "id": 12,
+        "title": "Vector Search and Similarity",
+        "text": "Vector search finds similar items by comparing their vector embeddings using distance metrics. Cosine similarity and Euclidean distance are commonly used to measure the semantic closeness between query and document vectors."
+    },
+    {
+        "id": 13,
+        "title": "Dimensionality Reduction",
+        "text": "Dimensionality reduction techniques like PCA and t-SNE reduce the number of features in a dataset while preserving important information. They help visualize high-dimensional data and improve computational efficiency."
+    },
+    {
+        "id": 14,
+        "title": "Clustering Algorithms",
+        "text": "Clustering algorithms group similar data points together based on feature similarity. K-means, hierarchical clustering, and DBSCAN are popular methods used for exploratory data analysis and pattern recognition."
+    },
+    {
+        "id": 15,
+        "title": "Deep Learning Applications",
+        "text": "Deep learning has transformed fields like computer vision, speech recognition, and game playing. It uses multi-layered neural networks to learn hierarchical representations of data at increasing levels of abstraction."
+    },
+    {
+        "id": 16,
+        "title": "Python Programming Basics",
+        "text": "Python is a high-level, interpreted programming language known for its readability and versatility. It supports multiple programming paradigms and has a vast ecosystem of libraries for data science and machine learning."
+    },
+    {
+        "id": 17,
+        "title": "Data Preprocessing Techniques",
+        "text": "Data preprocessing involves transforming raw data into a clean, usable format. Steps include handling missing values, normalizing features, encoding categorical variables, and splitting datasets into training and test sets."
+    },
+    {
+        "id": 18,
+        "title": "Model Evaluation Metrics",
+        "text": "Model evaluation metrics quantify the performance of machine learning models. Accuracy, precision, recall, F1-score, and ROC-AUC are standard metrics for classification, while MSE and MAE are used for regression."
+    },
+    {
+        "id": 19,
+        "title": "Semantic Search Overview",
+        "text": "Semantic search goes beyond keyword matching by understanding the intent and contextual meaning of search queries. It uses natural language understanding and vector embeddings to retrieve results that are conceptually related."
+    },
+    {
+        "id": 20,
+        "title": "Parallel Computing in Python",
+        "text": "Parallel computing in Python can be achieved using multiprocessing, threading, or async I/O. Libraries like Dask and Ray enable distributed computing for large-scale data processing tasks beyond single-machine limits."
+    }
+]
